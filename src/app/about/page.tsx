@@ -41,6 +41,13 @@ export default function About() {
             </p>
           </article>
 
+          <article>
+            <h2 className="text-xl md:text-2xl" style={{color: 'var(--foreground)', lineHeight: '32px', transform: 'translateY(-3px)', marginBottom: '40px'}}>Product</h2>
+            <p className="text-sm md:text-base ml-3 md:ml-5" style={{color: 'var(--foreground-muted)', lineHeight: '28px', marginBottom: '0px', transform: 'translateY(-2px)'}}>
+            <a href="/products/dripdrop/" className="underline hover:opacity-70 transition-opacity duration-200" style={{color: 'var(--foreground)'}}>dripdrop</a> — 注ぐタイミングと量を、タイマーと音声で案内するコーヒー抽出タイマーです。個人で企画・デザイン・開発し、公開しています。
+            </p>
+          </article>
+
             <article>
             <h2 className="text-xl md:text-2xl" style={{color: 'var(--foreground)', lineHeight: '32px', marginBottom: '40px', transform: 'translateY(-3px)'}}>Contact</h2>
             

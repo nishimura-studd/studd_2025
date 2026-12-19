@@ -45,8 +45,22 @@ const Navigation = () => {
         </a>
       </div>
       
-      {/* About Link */}
-      <nav className="fixed top-6 right-6 z-50">
+      {/* Page Links */}
+      <nav className="fixed top-6 right-6 z-50 flex gap-6">
+        <a
+          href="/products/dripdrop/"
+          className="text-sm font-light hover:opacity-70 transition-opacity duration-200"
+          style={{
+            background: 'transparent',
+            border: 'none',
+            color: 'var(--foreground)',
+            lineHeight: '20px',
+            padding: 0,
+            textDecoration: 'none'
+          }}
+        >
+          dripdrop
+        </a>
         <a
           href="/about"
           className="text-sm font-light hover:opacity-70 transition-opacity duration-200"

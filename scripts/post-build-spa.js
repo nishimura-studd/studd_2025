@@ -19,6 +19,9 @@ ErrorDocument 404 /index.html
 RewriteCond %{QUERY_STRING} _rsc= [NC]
 RewriteRule ^(.*)$ - [F,L]
 
+# /products/ has no index page yet -> dripdrop (remove when the index page is added)
+RewriteRule ^products/?$ /products/dripdrop/ [R=302,L]
+
 # Serve existing files and directories directly
 RewriteCond %{REQUEST_FILENAME} -f [OR]
 RewriteCond %{REQUEST_FILENAME} -d

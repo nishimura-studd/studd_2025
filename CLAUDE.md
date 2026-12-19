@@ -120,6 +120,7 @@ type Work = {
 - `app/components/Navigation.tsx` - 条件付きナビゲーション（ホームページのみ表示）
 - `app/page.tsx` - DrumSync3Dフルスクリーン統合
 - `app/about/page.tsx` - Profile + Skills + Contact統合ページ
+- `app/products/dripdrop/page.tsx` - dripdrop のショーケース（動画 + 紹介）。`.theme-dark` を付けたページは `globals.css` で全面が黒背景になる
 - `app/works/page.tsx` - フィルタリング + 認証モーダル付きプロジェクトリスト
 - `app/works/[id]/page.tsx` - 複数画像サポート付きプロジェクト詳細ビュー
 
@@ -130,7 +131,7 @@ type Work = {
 - レスポンシブPADサイズ調整とタッチ操作最適化
 
 **ナビゲーション設計:**
-- ホーム: 左上「studd. / スタッド.」ロゴ + 右上「about」リンク
+- ホーム: 左上「studd. / スタッド.」ロゴ + 右上「dripdrop」「about」リンク
 - 他ページ: ナビゲーション非表示、各ページ内で独自ナビゲーション
 
 **認証フロー:**
@@ -153,6 +154,7 @@ src/
 │   │   ├── WorkItem.tsx     # プロジェクト表示
 │   │   └── DesignGrid.tsx   # 開発用グリッド表示（Ctrl+G切替）
 │   ├── about/            # Profile + Skills + Contact統合
+│   ├── products/         # 自作プロダクトの紹介（受託の実績は works）
 │   └── works/            # Works関連ページ
 ├── contexts/             # React Contextプロバイダー
 ├── lib/                  # コアユーティリティ + 3D/音響システム
@@ -223,11 +225,13 @@ src/
 
 - `out/index.html` - ホームページ（DrumSync3D）
 - `out/about/index.html` - aboutページ
+- `out/products/dripdrop/index.html` - dripdrop ショーケース（`/products/` は一覧ページができるまで .htaccess で転送）
 - `out/works/index.html` - 作品一覧ページ
 - `out/works/[1-82]/index.html` - 各作品詳細ページ（事前レンダリング済み）
 - `out/404.html` / `out/404/index.html` - 404ページ
 - `out/_next/` - JS/CSSチャンク（`generateBuildId`により固定ID`studd-static`）
 - `out/assets/glb/` - 3Dモデルアセット
+- `out/assets/products/` - プロダクト紹介の動画・画像
 - `out/.htaccess` - App Router用リライトルール
 
 各HTMLと同階層に`index.txt`（RSCペイロード）も出力される。
