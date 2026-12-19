@@ -140,7 +140,7 @@ export default function DripdropPage() {
         <video
           className="block w-full"
           style={{aspectRatio: '16 / 9', border: '1px solid var(--border)'}}
-          src={`${ASSETS}/promo.mp4`}
+          src={`${ASSETS}/promo-v2.mp4`}
           poster={`${ASSETS}/poster.jpg`}
           width={1920}
           height={1080}
